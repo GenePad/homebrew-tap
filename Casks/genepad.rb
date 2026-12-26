@@ -1,6 +1,6 @@
 cask "genepad" do
-  version "0.7.16"
-  sha256 "4cbd7ce1e85f36ed7204e9dcb584ae2b11aedcd94b39444331b671cb5efc3d62"
+  version "0.7.17"
+  sha256 "6de01bbdb3a6bc9cf0cf4bec2afed9e88464978ea8a6e8dec954e1b53b585f8c"
 
   # 与应用内 updater / 官网一键脚本共用同一份 .app.tar.gz（同文件同哈希）；
   # 0.7.1 起 .app.zip 停产（macOS 渠道精简为 dmg + .app.tar.gz）
